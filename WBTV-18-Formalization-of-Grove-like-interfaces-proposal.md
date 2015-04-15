@@ -1,7 +1,9 @@
 ## Introduction
 This document defines an interface for connecting 
 “client-like” devices(servos, lights, sensors, etc), to “master-like” devices, using a direct analog link, in a manner than is compatible with common electronic blocks. This interface is intended for point-to-point connections over distances under 3 meters.
- ## Connector
+
+## Connector
+
 The connector is to have at minimum 3 pins, and should be polarized. Pin 0 should always be GND/0V, and pin 1 should always be +5v PWR. Pins 2-N should be referred to as SIG0-SIGn.
 
 Pins are to be identified with pin 0 on the left when looking into the female housing with the polarizing element(tab, etc) facing up, or using the standard numbering scheme when the connector used has one.
