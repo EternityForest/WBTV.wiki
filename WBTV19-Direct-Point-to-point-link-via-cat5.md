@@ -31,4 +31,16 @@ Devices may apply up to 15V of negative voltage to any pin so long as current is
 
 No device may supply a power supply that may be reversed or use alternating current on pins 7 and 8 or  4 and 5 of an 8P8 connector.
 
-Two devices that both supply power must not be damaged or cause current in excess of 600mA if connected together. 
+Two devices that both supply power must not be damaged or cause current in excess of 600mA if connected together.
+
+When I2C is carried over RJ45, pins 1 should be used for SCL and 3 for SDA.
+
+When one-wire is carried over RJ45, pin 1 should be used for DQ.
+
+When general digital or analog data is carried via RJ45, pins should be preferred in order 1,3,2,6,4,5,7,8.
+
+When full-duplex serial is carried via RJ45, the client-like device should transmit on pin 1 and recieve on 3.
+
+When RS485 is carried via RJ45, pin 3 should be used for + and 6 for -.
+
+When normal CANBUS is carried via RJ45, CANH should be mapped to 1 and CANL to 2.
