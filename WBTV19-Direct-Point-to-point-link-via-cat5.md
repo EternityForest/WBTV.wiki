@@ -41,6 +41,8 @@ When general digital or analog data is carried via RJ45, pins should be preferre
 
 When full-duplex serial is carried via RJ45, the client-like device should transmit on pin 1 and recieve on 3.
 
-When RS485 is carried via RJ45, pin 3 should be used for + and 6 for -.
+When RS485 is carried via RJ45, pin 1 should be used for + and 2 for -.
 
 When normal CANBUS is carried via RJ45, CANH should be mapped to 1 and CANL to 2.
+
+Client like devices that are powered by a means other than their WBTV19 port must have a 10k resistor between WBTV19 ground and device ground.
